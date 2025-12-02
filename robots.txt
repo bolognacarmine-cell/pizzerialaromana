@@ -1,0 +1,7 @@
+# robots.txt per Pizzeria La Romana
+
+User-agent: *
+Disallow:
+
+# Sitemap per aiutare i motori di ricerca a trovare tutte le pagine
+Sitemap: https://pizzerialaromana.netlify.app/sitemap.xml

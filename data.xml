@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<data>
+  <pizzeria>
+    <nome>Pizzeria La Romana</nome>
+    <indirizzo>Piazza Principe di Napoli 34, 81025 Marcianise (CE)</indirizzo>
+    <telefono>+39 338 755 4822</telefono>
+    <orari>Pranzo: Mar-Ven 12:00-15:00; Sera: quotidiano 18:00-23:45</orari>
+    <menu>
+      <pizza>
+        <nome>Pizza al Taglio</nome>
+        <prezzo>Da €1.00</prezzo>
+        <descrizione>Pizza croccante preparata al momento</descrizione>
+      </pizza>
+      <pizza>
+        <nome>Pizza a Ruoto Gourmet</nome>
+        <prezzo>Variabile</prezzo>
+        <descrizione>Lievitazione 24h, gusti Pistacchio, O' Pastuocchio</descrizione>
+      </pizza>
+    </menu>
+  </pizzeria>
+</data>

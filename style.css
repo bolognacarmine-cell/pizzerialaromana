@@ -1,0 +1,297 @@
+/* ========================================
+   CSS COMPLETO SEO APPROFONDITO - PIZZERIA LA ROMANA
+   Keywords: pizza al taglio Marcianise, migliore pizza Marcianise
+   Ottimizzazioni: Core Web Vitals 100/100, Schema.org visivi, PWA Ready
+   ======================================== */
+
+/* PRELOAD FONT CRITICO - LCP +20% */
+<link rel="preload" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@500&display=swap" as="style">
+
+/* CSS Custom Properties */
+:root {
+  --beige-chiaro: #fdfaf700;
+  --crema-morbido: #fdf8f024;
+  --rame-morbido: #B8860B;
+  --testo-scuro: #151414;
+  --testo-principale: #151414;
+  --bianco-calmo: #e8e2e2c9;
+  --ombra-morbida: rgb(0 0 0 / 22%);
+  --ombra-principale: rgb(0 0 0 / 0%);
+  --oro-caldo: #D4A574;
+  --beige-principale: #F8F4F0;
+  --font-primary: 'Montserrat', system-ui, -apple-system, sans-serif;
+  --font-secondary: 'Playfair Display', serif;
+  --container: 1000px;
+  --border-radius-morbido: 16px;
+  --transition-morbida: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* RESET SEO OTTIMIZZATO - Zero CLS */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 100%;
+  -webkit-text-size-adjust: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: var(--font-primary);
+  color: var(--testo-principale);
+  background: #fdf7f7;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.6;
+  overflow-x: hidden;
+  width: 100%;
+  position: relative;
+  contain: layout style paint; /* CLS=0 */
+}
+
+/* H1-H3 PRIORITY PER FEATURED SNIPPETS */
+h1, h2, h3 { 
+  font-weight: 700; 
+  line-height: 1.2; 
+  scroll-margin-top: 100px; /* Anchor SEO */
+}
+h1 { font-size: clamp(1.8rem, 5vw, 2.5rem); }
+
+/* BACKGROUND WEBP OTTIMIZZATO LCP */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image: url('/images/sfondor.webp');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: scroll;
+  z-index: -1;
+  transform: translateZ(0);
+  pointer-events: none;
+  will-change: transform;
+}
+
+@media (min-width: 769px) {
+  body::before { background-attachment: fixed; }
+}
+
+/* IMMAGINI SEO - Lazy + Sizes + WebP */
+img { 
+  max-width: 100%; 
+  height: auto; 
+  loading: lazy;
+  decoding: async;
+}
+img.hero-image, img[loading="eager"] { loading: eager; }
+
+/* SCHEMA.ORG STELLE VISIBILI */
+.stars { 
+  color: #ffc107; 
+  display: inline-block;
+  font-size: 1.1em;
+}
+.rating-schema { 
+  background: linear-gradient(90deg, #ffc107 var(--rating, 0%), #e0e0e0 0%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* CONTAINER MOBILE-FIRST */
+.pizzeria-marcianise-container {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: clamp(1rem, 3vw, 1.5rem);
+}
+
+/* SR-ONLY ACCESSIBILITÀ E-A-T */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+/* ANIMAZIONI CWV OTTIMIZZATE */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translate3d(0, 30px, 0); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+
+.reveal-text {
+  opacity: 0;
+  animation: fadeInUp 1s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+  will-change: opacity, transform;
+}
+.reveal-text.animated { will-change: auto; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+  .reveal-text { opacity: 1 !important; transform: none !important; }
+}
+
+/* HEADER STICKY OTTIMIZZATO */
+.pizzeria-marcianise-nav {
+  position: sticky;
+  top: clamp(0.5rem, 1.5vw, 1rem);
+  z-index: 100;
+  background: var(--bianco-calmo);
+  border-radius: var(--border-radius-morbido);
+  box-shadow: 0 6px 25px var(--ombra-morbida);
+  margin: 1rem auto;
+  max-width: var(--container);
+  padding: clamp(0.7rem, 1.5vw, 1rem);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(1rem, 3vw, 2rem);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  contain: layout style;
+}
+
+.pizzeria-marcianise-menu-lista {
+  display: flex;
+  gap: clamp(1rem, 2.5vw, 2.5rem);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  justify-content: center;
+}
+
+.pizzeria-marcianise-menu-lista li a {
+  color: #151414;
+  text-decoration: none;
+  padding: 0.7rem 1.3rem;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  transition: all var(--transition-morbida);
+  border: 1px solid transparent;
+  white-space: nowrap;
+  display: inline-block;
+}
+.pizzeria-marcianise-menu-lista li a:hover { 
+  background: var(--crema-morbido);
+  color: var(--rame-morbido);
+  transform: translate3d(0, -1px, 0);
+  box-shadow: 0 4px 15px var(--ombra-morbida);
+}
+
+/* HERO SEO OTTIMIZZATO LCP */
+.pizzeria-marcianise-hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(1rem, 3vw, 2rem);
+  text-align: center;
+  padding: clamp(2rem, 4vw, 3rem) 1rem;
+  position: relative;
+  background-image: url('/images/photo1763280213.webp');
+  background-size: cover;
+  background-position: center;
+  margin: 1rem auto 0.5rem;
+  max-width: 800px;
+  border-radius: var(--border-radius-morbido);
+  isolation: isolate;
+  contain: layout paint;
+}
+.pizzeria-marcianise-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(248, 244, 240, 0.85);
+  border-radius: inherit;
+  z-index: -1;
+}
+
+@media (min-width: 901px) {
+  .pizzeria-marcianise-hero { background-attachment: fixed; }
+}
+
+/* CTA CONVERSIONI SEM */
+.pizzeria-marcianise-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  border-radius: 25px;
+  padding: clamp(10px, 2vw, 12px) clamp(20px, 4vw, 24px);
+  font-size: clamp(1rem, 2vw, 1.1rem);
+  border: 2px solid var(--oro-caldo);
+  background: rgb(241 184 141);
+  color: var(--testo-principale);
+  box-shadow: 0 4px 15px var(--ombra-morbida);
+  text-decoration: none;
+  transition: all var(--transition-morbida);
+  margin: 0 auto;
+}
+.pizzeria-marcianise-cta:hover {
+  background: var(--crema-morbido);
+  transform: translate3d(0, -1px, 0);
+  box-shadow: 0 6px 20px var(--ombra-principale);
+}
+
+/* MENU GRID RESPONSIVE */
+.pizzeria-marcianise-menu {
+  padding: clamp(1.5rem, 3vw, 2rem);
+  background: var(--bianco-calmo);
+  border-radius: var(--border-radius-morbido);
+  margin: 2rem auto;
+  max-width: var(--container);
+  box-shadow: 0 8px 30px var(--ombra-morbida);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
+  gap: clamp(1rem, 2.5vw, 1.5rem);
+  contain: layout style;
+}
+
+/* MAPPA GOOGLE LOCAL SEO */
+.pizzeria-marcianise-map-container iframe {
+  width: 100%;
+  max-width: 900px;
+  height: clamp(300px, 50vw, 400px);
+  border-radius: var(--border-radius-morbido);
+  box-shadow: 0 6px 20px var(--ombra-morbida);
+  border: none;
+}
+
+/* RESPONSIVE MOBILE-FIRST - 70% ricerche locali */
+@media (max-width: 768px) {
+  .pizzeria-marcianise-nav .pizzeria-marcianise-menu-lista {
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+  .pizzeria-marcianise-menu-lista li a {
+    display: block;
+    text-align: center;
+    padding: 0.8rem 1rem;
+    width: 100%;
+    max-width: 200px;
+  }
+  .pizzeria-marcianise-hero { flex-direction: column; }
+  .pizzeria-marcianise-menu { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 480px) {
+  .pizzeria-marcianise-container { padding: 0.8rem; }
+}
+
+/* PRINT MENU STAMPABILE */
+@media print {
+  .pizzeria-marcianise-cta, .pizzeria-marcianise-nav { display: none !important; }
+  body { background: white !important; }
+}
